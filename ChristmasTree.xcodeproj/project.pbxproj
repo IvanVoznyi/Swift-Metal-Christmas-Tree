@@ -1,0 +1,463 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00508A9AD961B29D519F6336 /* BaubleMotion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81D9F8162C33270C9C9C23BA /* BaubleMotion.swift */; };
+		021C6248630216D88E548257 /* ScreenHeadroom.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86F5505A20F68407C9BAA1BD /* ScreenHeadroom.swift */; };
+		1C03472EFD8458688C590B6E /* Decoration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A956BE6508B6F314FE319EA /* Decoration.swift */; };
+		1D693CA909F8838F8B97B654 /* BaubleColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 353C13E014DE9C6B58897B95 /* BaubleColor.swift */; };
+		1F438AEBB288BC890AF56C46 /* BaublePhysics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20829D01754B332B0DD1D047 /* BaublePhysics.swift */; };
+		2C8C0821EDD8E8A6204D2D66 /* BaubleDesign.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6D5D0AD126B044BDBCCC371 /* BaubleDesign.swift */; };
+		2C90A2858CEE8E6F83358F71 /* Crystals.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63A6AD00392C8861970C12C1 /* Crystals.swift */; };
+		2CB70A9319EA05AA2F4FA11A /* Snow.metal in Sources */ = {isa = PBXBuildFile; fileRef = 49367CA8AD741C60E0DDB2B1 /* Snow.metal */; };
+		323D4DE056102F4D042871CF /* Bauble.metal in Sources */ = {isa = PBXBuildFile; fileRef = 345AFE290CBE4FE4523AE86B /* Bauble.metal */; };
+		44A6D1710EF28D0C70EE6410 /* TreeRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40C73CF624589DE22AD995B6 /* TreeRenderer.swift */; };
+		489671F949081C6B0F465205 /* OptionsPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E05A9DD49EF0ABDBA7CB817 /* OptionsPanel.swift */; };
+		4A72230EC375EDD50FBD1103 /* ChristmasTreeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A695D7E290EECDC3638433B /* ChristmasTreeApp.swift */; };
+		4ACEAC62C93E1687CFF898A2 /* BaubleGarland.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7576148D71AFE1454B6A43C /* BaubleGarland.swift */; };
+		4EB9C4B0313E87243C2C3EE2 /* SeededGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4F94D8620B6A76C405A350A /* SeededGenerator.swift */; };
+		5BD3BADF17D1F74063608257 /* TreeLight.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71842E5A47111A33292C16D2 /* TreeLight.swift */; };
+		619B62ACC6727309765EF109 /* Bloom.metal in Sources */ = {isa = PBXBuildFile; fileRef = BD1B28FE31E8C1C6BAA401CB /* Bloom.metal */; };
+		79957E5BF229ED2699FB992B /* Ribbon.metal in Sources */ = {isa = PBXBuildFile; fileRef = 6D2AA627806F6A49C27CAE96 /* Ribbon.metal */; };
+		8F902C63C17F0935A73E89E9 /* Ground.metal in Sources */ = {isa = PBXBuildFile; fileRef = 0469555673CAFF470369B43D /* Ground.metal */; };
+		9BECFF42D1AD7715D597A403 /* TreeStage.swift in Sources */ = {isa = PBXBuildFile; fileRef = D32A8A3A0174B14EFD695BA9 /* TreeStage.swift */; };
+		9EB37ED80613863ED1995356 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA87969D67DE37F43CA72822 /* ContentView.swift */; };
+		ADE1AB56090D7A1CB1273F9B /* TreeConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF3A7525C9DCAF72F8363177 /* TreeConfiguration.swift */; };
+		B5EF0ADA70372497F747F751 /* TreeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14B970E9648EF711333FF771 /* TreeView.swift */; };
+		C39CA95AE09333161D26CCA3 /* Backdrop.metal in Sources */ = {isa = PBXBuildFile; fileRef = 7B906B40C97FD73E30C32B94 /* Backdrop.metal */; };
+		E678FDB0BDF28D75451A95FF /* Foliage.metal in Sources */ = {isa = PBXBuildFile; fileRef = 8D6DBEED1E77B99A2C82FDBF /* Foliage.metal */; };
+		EA0BA112090D2C04E1580238 /* Particles.metal in Sources */ = {isa = PBXBuildFile; fileRef = F5749A6899948A9A2FBBDB60 /* Particles.metal */; };
+		F630757C6D76EFF5CB544C25 /* Crystals.metal in Sources */ = {isa = PBXBuildFile; fileRef = 3A9EF210246B29126D4B644D /* Crystals.metal */; };
+		F7E14115F54A7858184A1FAC /* Lights.metal in Sources */ = {isa = PBXBuildFile; fileRef = FAF7662284DECE0DD2296068 /* Lights.metal */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		00369169B34A6C3764B94CCF /* ChristmasTree-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "ChristmasTree-Bridging-Header.h"; sourceTree = "<group>"; };
+		0469555673CAFF470369B43D /* Ground.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Ground.metal; sourceTree = "<group>"; };
+		14B970E9648EF711333FF771 /* TreeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TreeView.swift; sourceTree = "<group>"; };
+		20829D01754B332B0DD1D047 /* BaublePhysics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaublePhysics.swift; sourceTree = "<group>"; };
+		2D9D81C98B8685DDABDDE6F3 /* ChristmasTree.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ChristmasTree.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		345AFE290CBE4FE4523AE86B /* Bauble.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Bauble.metal; sourceTree = "<group>"; };
+		353C13E014DE9C6B58897B95 /* BaubleColor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaubleColor.swift; sourceTree = "<group>"; };
+		3A9EF210246B29126D4B644D /* Crystals.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Crystals.metal; sourceTree = "<group>"; };
+		40C73CF624589DE22AD995B6 /* TreeRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TreeRenderer.swift; sourceTree = "<group>"; };
+		4371FEDE4FA82ACB408E976D /* Stage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Stage.h; sourceTree = "<group>"; };
+		49367CA8AD741C60E0DDB2B1 /* Snow.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Snow.metal; sourceTree = "<group>"; };
+		4A695D7E290EECDC3638433B /* ChristmasTreeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChristmasTreeApp.swift; sourceTree = "<group>"; };
+		4A956BE6508B6F314FE319EA /* Decoration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Decoration.swift; sourceTree = "<group>"; };
+		63A6AD00392C8861970C12C1 /* Crystals.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Crystals.swift; sourceTree = "<group>"; };
+		6D2AA627806F6A49C27CAE96 /* Ribbon.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Ribbon.metal; sourceTree = "<group>"; };
+		71842E5A47111A33292C16D2 /* TreeLight.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TreeLight.swift; sourceTree = "<group>"; };
+		7B906B40C97FD73E30C32B94 /* Backdrop.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Backdrop.metal; sourceTree = "<group>"; };
+		81D9F8162C33270C9C9C23BA /* BaubleMotion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaubleMotion.swift; sourceTree = "<group>"; };
+		86F5505A20F68407C9BAA1BD /* ScreenHeadroom.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenHeadroom.swift; sourceTree = "<group>"; };
+		8D6DBEED1E77B99A2C82FDBF /* Foliage.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Foliage.metal; sourceTree = "<group>"; };
+		902B6D5F760E353F469BD05A /* ShaderTypes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ShaderTypes.h; sourceTree = "<group>"; };
+		9E05A9DD49EF0ABDBA7CB817 /* OptionsPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OptionsPanel.swift; sourceTree = "<group>"; };
+		B4F94D8620B6A76C405A350A /* SeededGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeededGenerator.swift; sourceTree = "<group>"; };
+		BD1B28FE31E8C1C6BAA401CB /* Bloom.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Bloom.metal; sourceTree = "<group>"; };
+		D32A8A3A0174B14EFD695BA9 /* TreeStage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TreeStage.swift; sourceTree = "<group>"; };
+		D6D5D0AD126B044BDBCCC371 /* BaubleDesign.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaubleDesign.swift; sourceTree = "<group>"; };
+		DA87969D67DE37F43CA72822 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E48AC48FE22CB3F3D69E6572 /* Figures.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Figures.h; sourceTree = "<group>"; };
+		E7576148D71AFE1454B6A43C /* BaubleGarland.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaubleGarland.swift; sourceTree = "<group>"; };
+		F5749A6899948A9A2FBBDB60 /* Particles.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Particles.metal; sourceTree = "<group>"; };
+		FAF7662284DECE0DD2296068 /* Lights.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Lights.metal; sourceTree = "<group>"; };
+		FF3A7525C9DCAF72F8363177 /* TreeConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TreeConfiguration.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		183163F23847E426E290D80F = {
+			isa = PBXGroup;
+			children = (
+				2CAE53DD36E6155D65864BF8 /* ChristmasTree */,
+				4118C9F0007F8A2ED848EDC8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		18E7B19B6AAD68BE74B23594 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				4A695D7E290EECDC3638433B /* ChristmasTreeApp.swift */,
+				DA87969D67DE37F43CA72822 /* ContentView.swift */,
+				9E05A9DD49EF0ABDBA7CB817 /* OptionsPanel.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		2CAE53DD36E6155D65864BF8 /* ChristmasTree */ = {
+			isa = PBXGroup;
+			children = (
+				18E7B19B6AAD68BE74B23594 /* App */,
+				F018DCF79D60789E66EDD7AC /* Bridge */,
+				D1F9CBB912A80E3BC649B210 /* Shaders */,
+				693EF0FF1A7BCF34D93488D8 /* Tree */,
+			);
+			path = ChristmasTree;
+			sourceTree = "<group>";
+		};
+		4118C9F0007F8A2ED848EDC8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2D9D81C98B8685DDABDDE6F3 /* ChristmasTree.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		693EF0FF1A7BCF34D93488D8 /* Tree */ = {
+			isa = PBXGroup;
+			children = (
+				353C13E014DE9C6B58897B95 /* BaubleColor.swift */,
+				D6D5D0AD126B044BDBCCC371 /* BaubleDesign.swift */,
+				E7576148D71AFE1454B6A43C /* BaubleGarland.swift */,
+				81D9F8162C33270C9C9C23BA /* BaubleMotion.swift */,
+				20829D01754B332B0DD1D047 /* BaublePhysics.swift */,
+				63A6AD00392C8861970C12C1 /* Crystals.swift */,
+				4A956BE6508B6F314FE319EA /* Decoration.swift */,
+				86F5505A20F68407C9BAA1BD /* ScreenHeadroom.swift */,
+				B4F94D8620B6A76C405A350A /* SeededGenerator.swift */,
+				FF3A7525C9DCAF72F8363177 /* TreeConfiguration.swift */,
+				71842E5A47111A33292C16D2 /* TreeLight.swift */,
+				40C73CF624589DE22AD995B6 /* TreeRenderer.swift */,
+				D32A8A3A0174B14EFD695BA9 /* TreeStage.swift */,
+				14B970E9648EF711333FF771 /* TreeView.swift */,
+			);
+			path = Tree;
+			sourceTree = "<group>";
+		};
+		D1F9CBB912A80E3BC649B210 /* Shaders */ = {
+			isa = PBXGroup;
+			children = (
+				7B906B40C97FD73E30C32B94 /* Backdrop.metal */,
+				345AFE290CBE4FE4523AE86B /* Bauble.metal */,
+				BD1B28FE31E8C1C6BAA401CB /* Bloom.metal */,
+				3A9EF210246B29126D4B644D /* Crystals.metal */,
+				8D6DBEED1E77B99A2C82FDBF /* Foliage.metal */,
+				0469555673CAFF470369B43D /* Ground.metal */,
+				FAF7662284DECE0DD2296068 /* Lights.metal */,
+				F5749A6899948A9A2FBBDB60 /* Particles.metal */,
+				6D2AA627806F6A49C27CAE96 /* Ribbon.metal */,
+				49367CA8AD741C60E0DDB2B1 /* Snow.metal */,
+				4371FEDE4FA82ACB408E976D /* Stage.h */,
+			);
+			path = Shaders;
+			sourceTree = "<group>";
+		};
+		F018DCF79D60789E66EDD7AC /* Bridge */ = {
+			isa = PBXGroup;
+			children = (
+				00369169B34A6C3764B94CCF /* ChristmasTree-Bridging-Header.h */,
+				E48AC48FE22CB3F3D69E6572 /* Figures.h */,
+				902B6D5F760E353F469BD05A /* ShaderTypes.h */,
+			);
+			path = Bridge;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		81B189810C3BD55DAF55D4AB /* ChristmasTree */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F20821FA3281C5E8763A65D1 /* Build configuration list for PBXNativeTarget "ChristmasTree" */;
+			buildPhases = (
+				DE13FA32E2068F8A134831C4 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ChristmasTree;
+			packageProductDependencies = (
+			);
+			productName = ChristmasTree;
+			productReference = 2D9D81C98B8685DDABDDE6F3 /* ChristmasTree.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BA6758DA4A19BFC594EE9ACE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					81B189810C3BD55DAF55D4AB = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = C6EDBF4B6EAD91C2148E1A51 /* Build configuration list for PBXProject "ChristmasTree" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 183163F23847E426E290D80F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4118C9F0007F8A2ED848EDC8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				81B189810C3BD55DAF55D4AB /* ChristmasTree */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DE13FA32E2068F8A134831C4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C39CA95AE09333161D26CCA3 /* Backdrop.metal in Sources */,
+				323D4DE056102F4D042871CF /* Bauble.metal in Sources */,
+				1D693CA909F8838F8B97B654 /* BaubleColor.swift in Sources */,
+				2C8C0821EDD8E8A6204D2D66 /* BaubleDesign.swift in Sources */,
+				4ACEAC62C93E1687CFF898A2 /* BaubleGarland.swift in Sources */,
+				00508A9AD961B29D519F6336 /* BaubleMotion.swift in Sources */,
+				1F438AEBB288BC890AF56C46 /* BaublePhysics.swift in Sources */,
+				619B62ACC6727309765EF109 /* Bloom.metal in Sources */,
+				4A72230EC375EDD50FBD1103 /* ChristmasTreeApp.swift in Sources */,
+				9EB37ED80613863ED1995356 /* ContentView.swift in Sources */,
+				F630757C6D76EFF5CB544C25 /* Crystals.metal in Sources */,
+				2C90A2858CEE8E6F83358F71 /* Crystals.swift in Sources */,
+				1C03472EFD8458688C590B6E /* Decoration.swift in Sources */,
+				E678FDB0BDF28D75451A95FF /* Foliage.metal in Sources */,
+				8F902C63C17F0935A73E89E9 /* Ground.metal in Sources */,
+				F7E14115F54A7858184A1FAC /* Lights.metal in Sources */,
+				489671F949081C6B0F465205 /* OptionsPanel.swift in Sources */,
+				EA0BA112090D2C04E1580238 /* Particles.metal in Sources */,
+				79957E5BF229ED2699FB992B /* Ribbon.metal in Sources */,
+				021C6248630216D88E548257 /* ScreenHeadroom.swift in Sources */,
+				4EB9C4B0313E87243C2C3EE2 /* SeededGenerator.swift in Sources */,
+				2CB70A9319EA05AA2F4FA11A /* Snow.metal in Sources */,
+				ADE1AB56090D7A1CB1273F9B /* TreeConfiguration.swift in Sources */,
+				5BD3BADF17D1F74063608257 /* TreeLight.swift in Sources */,
+				44A6D1710EF28D0C70EE6410 /* TreeRenderer.swift in Sources */,
+				9BECFF42D1AD7715D597A403 /* TreeStage.swift in Sources */,
+				B5EF0ADA70372497F747F751 /* TreeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0220EE35061BC8FF41181272 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		52E60C6711937A7ED5A48BD8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CADisableMinimumFrameDurationOnPhone = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Christmas Tree";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MTL_HEADER_SEARCH_PATHS = "$(SRCROOT)/ChristmasTree/Bridge";
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ChristmasTree;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "ChristmasTree/Bridge/ChristmasTree-Bridging-Header.h";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		623A6ADC582AE9DF564079EA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		C183CD7CAF01201F5191FB62 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CADisableMinimumFrameDurationOnPhone = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Christmas Tree";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MTL_HEADER_SEARCH_PATHS = "$(SRCROOT)/ChristmasTree/Bridge";
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ChristmasTree;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "ChristmasTree/Bridge/ChristmasTree-Bridging-Header.h";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C6EDBF4B6EAD91C2148E1A51 /* Build configuration list for PBXProject "ChristmasTree" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				623A6ADC582AE9DF564079EA /* Debug */,
+				0220EE35061BC8FF41181272 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F20821FA3281C5E8763A65D1 /* Build configuration list for PBXNativeTarget "ChristmasTree" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				52E60C6711937A7ED5A48BD8 /* Debug */,
+				C183CD7CAF01201F5191FB62 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BA6758DA4A19BFC594EE9ACE /* Project object */;
+}
